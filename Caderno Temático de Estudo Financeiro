@@ -1,0 +1,183 @@
+# NotebookLM – Caderno Temático de Estudo Financeiro
+
+Este documento descreve a criação de um **caderno temático no NotebookLM**, com foco no uso de Inteligência Artificial como ferramenta de **aprendizagem ativa**, por meio de curadoria de fontes abertas, formulação de perguntas estratégicas e organização do conhecimento.
+
+---
+
+## 1. Tema do Caderno
+
+**Tema:**  
+Fundamentos de Finanças Pessoais e Financeiras (nível introdutório)
+
+O tema pode ser adaptado para outros assuntos financeiros, como:
+- Introdução a Investimentos
+- Mercado Financeiro
+- Orçamento, Juros e Inflação
+- Educação Financeira Básica
+
+---
+
+## 2. Objetivos de Estudo
+
+- Compreender os principais conceitos introdutórios de finanças.
+- Entender a relação entre risco, retorno e liquidez.
+- Analisar o impacto dos juros e da inflação nas decisões financeiras.
+- Desenvolver pensamento crítico a partir de fontes confiáveis.
+- Utilizar a IA como apoio à síntese, comparação e revisão de conteúdos.
+
+---
+
+## 3. Fontes Utilizadas (3 a 5 fontes abertas)
+
+### Fonte 1
+- **Título:**
+- **Instituição/Autor:**
+- **Tipo:** PDF / Texto
+- **Link:**
+- **Descrição resumida:**
+
+### Fonte 2
+- **Título:**
+- **Instituição/Autor:**
+- **Tipo:** PDF / Texto
+- **Link:**
+- **Descrição resumida:**
+
+### Fonte 3
+- **Título:**
+- **Instituição/Autor:**
+- **Tipo:** PDF / Texto
+- **Link:**
+- **Descrição resumida:**
+
+### Fonte 4 (opcional)
+- **Título:**
+- **Instituição/Autor:**
+- **Tipo:** PDF / Texto
+- **Link:**
+- **Descrição resumida:**
+
+---
+
+## 4. Perguntas Estratégicas
+
+As perguntas abaixo orientam o estudo e a interação com a IA:
+
+1. O que são finanças pessoais e por que são importantes?
+2. Qual a diferença entre juros simples e juros compostos?
+3. Como a inflação afeta o poder de compra ao longo do tempo?
+4. O que significa risco, retorno e liquidez em produtos financeiros?
+5. Como o valor do dinheiro no tempo influencia decisões financeiras?
+
+---
+
+## 5. Prompts Testados no NotebookLM
+
+### Prompt 1 – Resumo
+Com base nas fontes do notebook, gere um resumo estruturado
+sobre fundamentos de finanças pessoais, destacando conceitos-chave.
+
+yaml
+Copiar código
+
+**Resumo da resposta da IA:**  
+(Registrar aqui)
+
+**Fontes citadas:**  
+(Registrar aqui)
+
+**Análise crítica:**  
+- Pontos fortes:
+- Limitações:
+- Ajustes necessários:
+
+---
+
+### Prompt 2 – Comparação
+Explique as diferenças entre juros simples e juros compostos,
+citando exemplos e referenciando as fontes.
+
+yaml
+Copiar código
+
+**Resumo da resposta da IA:**  
+(Registrar aqui)
+
+**Fontes citadas:**  
+(Registrar aqui)
+
+**Análise crítica:**  
+- Pontos fortes:
+- Limitações:
+- Ajustes necessários:
+
+---
+
+### Prompt 3 – Aplicação prática
+Explique como inflação e taxa de juros impactam decisões financeiras
+de curto e longo prazo.
+
+yaml
+Copiar código
+
+**Resumo da resposta da IA:**  
+(Registrar aqui)
+
+**Fontes citadas:**  
+(Registrar aqui)
+
+**Análise crítica:**  
+- Pontos fortes:
+- Limitações:
+- Ajustes necessários:
+
+---
+
+## 6. Resumo Consolidado (Miniguia de Estudo)
+
+### Fundamentos de Finanças
+- 
+
+### Juros e Valor do Dinheiro no Tempo
+- 
+
+### Inflação, Risco e Retorno
+- 
+
+### Aplicações Práticas
+- 
+
+---
+
+## 7. Glossário de Conceitos
+
+- **Inflação:**  
+- **Juros Simples:**  
+- **Juros Compostos:**  
+- **Risco:**  
+- **Retorno:**  
+- **Liquidez:**  
+
+---
+
+## 8. Prompts Reutilizáveis para Revisão
+
+- Explique este conceito financeiro como se eu fosse iniciante.
+- Gere um resumo estruturado com base nas fontes.
+- Compare dois conceitos financeiros utilizando exemplos práticos.
+- Quais riscos estão associados a este conceito?
+- Gere perguntas de revisão sobre este tema.
+
+---
+
+## 9. Resultado do Exercício
+
+O resultado final consiste em um **miniguia de estudo estruturado**, com base em fontes abertas, perguntas estratégicas e uso crítico da IA. O exercício demonstra a aplicação do NotebookLM como ferramenta de aprendizagem ativa, organização do conhecimento e apoio a estudos futuros.
+
+---
+
+## 10. Observações Metodológicas
+
+- As respostas da IA devem ser analisadas criticamente.
+- Todas as informações devem estar fundamentadas nas fontes.
+- O foco não é apenas o conteúdo, mas o processo de aprendizagem.
